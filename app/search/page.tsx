@@ -40,7 +40,7 @@ async function SearchPage({ searchParams }: Props) {
           {results.content.total_listings}
         </h3>
 
-        <div className="space-y-2 mt-5">
+        <div className="space-y-2 mt-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5">
           {results.content.listings.map((item, i) => (
             <div
               key={i}
@@ -70,7 +70,7 @@ async function SearchPage({ searchParams }: Props) {
                       <p className="text-xs">{item.rating_count}</p>
                     </div>
 
-                    <p className="flex items-center justify-center font-bold text-sm w-10 h-10 text-white bg-blue-900 rounded-lg flex-shrink-0">
+                    <p className="flex items-center justify-center font-bold text-sm w-20 h-10 text-white bg-blue-900 rounded-lg flex-shrink-0">
                       {item.rating || "N/A"}
                     </p>
                   </div>
